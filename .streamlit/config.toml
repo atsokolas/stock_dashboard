@@ -1,0 +1,18 @@
+# Tokyo Night theme to match the Omarchy Quattro iPad desktop
+# (github.com/atsokolas/personal_app_store), which embeds this
+# dashboard in its Stocks window.
+[theme]
+base = "dark"
+primaryColor = "#7aa2f7"
+backgroundColor = "#1a1b26"
+secondaryBackgroundColor = "#1f2335"
+textColor = "#c0caf5"
+font = "monospace"
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
